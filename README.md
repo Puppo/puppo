@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
-2. ℹ️ Labeled PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
-3. 🎉 Merged PR [#53](https://github.com/TheCodePace/fastify-http-query/pull/53) in [TheCodePace/fastify-http-query](https://github.com/TheCodePace/fastify-http-query)
-4. 💪 Opened PR [#53](https://github.com/TheCodePace/fastify-http-query/pull/53) in [TheCodePace/fastify-http-query](https://github.com/TheCodePace/fastify-http-query)
-5. 💪 Opened PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
+1. 💪 Opened PR [#144](https://github.com/xedotnet/website/pull/144) in [xedotnet/website](https://github.com/xedotnet/website)
+2. 🎉 Merged PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
+3. ℹ️ Labeled PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
+4. 🎉 Merged PR [#53](https://github.com/TheCodePace/fastify-http-query/pull/53) in [TheCodePace/fastify-http-query](https://github.com/TheCodePace/fastify-http-query)
+5. 💪 Opened PR [#53](https://github.com/TheCodePace/fastify-http-query/pull/53) in [TheCodePace/fastify-http-query](https://github.com/TheCodePace/fastify-http-query)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

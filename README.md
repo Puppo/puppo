@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#145](https://github.com/xedotnet/website/pull/145) in [xedotnet/website](https://github.com/xedotnet/website)
-2. 🎉 Merged PR [#144](https://github.com/xedotnet/website/pull/144) in [xedotnet/website](https://github.com/xedotnet/website)
-3. 💪 Opened PR [#144](https://github.com/xedotnet/website/pull/144) in [xedotnet/website](https://github.com/xedotnet/website)
-4. 🎉 Merged PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
-5. ℹ️ Labeled PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
+1. 💪 Opened PR [#156](https://github.com/xedotnet/website/pull/156) in [xedotnet/website](https://github.com/xedotnet/website)
+2. 💪 Opened PR [#145](https://github.com/xedotnet/website/pull/145) in [xedotnet/website](https://github.com/xedotnet/website)
+3. 🎉 Merged PR [#144](https://github.com/xedotnet/website/pull/144) in [xedotnet/website](https://github.com/xedotnet/website)
+4. 💪 Opened PR [#144](https://github.com/xedotnet/website/pull/144) in [xedotnet/website](https://github.com/xedotnet/website)
+5. 🎉 Merged PR [#7259](https://github.com/fastify/fastify/pull/7259) in [fastify/fastify](https://github.com/fastify/fastify)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

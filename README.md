@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5](https://github.com/Puppo/minesweeper/pull/5) in [Puppo/minesweeper](https://github.com/Puppo/minesweeper)
-2. 🎉 Merged PR [#145](https://github.com/xedotnet/website/pull/145) in [xedotnet/website](https://github.com/xedotnet/website)
-3. 💪 Opened PR [#156](https://github.com/xedotnet/website/pull/156) in [xedotnet/website](https://github.com/xedotnet/website)
-4. 💪 Opened PR [#145](https://github.com/xedotnet/website/pull/145) in [xedotnet/website](https://github.com/xedotnet/website)
-5. 🎉 Merged PR [#144](https://github.com/xedotnet/website/pull/144) in [xedotnet/website](https://github.com/xedotnet/website)
+1. 🎉 Merged PR [#5](https://github.com/Puppo/minesweeper/pull/5) in [Puppo/minesweeper](https://github.com/Puppo/minesweeper)
+2. 💪 Opened PR [#5](https://github.com/Puppo/minesweeper/pull/5) in [Puppo/minesweeper](https://github.com/Puppo/minesweeper)
+3. 🎉 Merged PR [#145](https://github.com/xedotnet/website/pull/145) in [xedotnet/website](https://github.com/xedotnet/website)
+4. 💪 Opened PR [#156](https://github.com/xedotnet/website/pull/156) in [xedotnet/website](https://github.com/xedotnet/website)
+5. 💪 Opened PR [#145](https://github.com/xedotnet/website/pull/145) in [xedotnet/website](https://github.com/xedotnet/website)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

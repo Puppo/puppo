@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#244](https://github.com/fastify/fastify-sensible/pull/244) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
-2. 💪 Opened PR [#243](https://github.com/fastify/fastify-sensible/pull/243) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
-3. 🗣 Commented on [#161](https://github.com/webmachinelearning/webmcp/issues/161#issuecomment-7692898537) in [webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp)
-4. 🎉 Merged PR [#10](https://github.com/Puppo/docker-harnesses/pull/10) in [Puppo/docker-harnesses](https://github.com/Puppo/docker-harnesses)
-5. 💪 Opened PR [#10](https://github.com/Puppo/docker-harnesses/pull/10) in [Puppo/docker-harnesses](https://github.com/Puppo/docker-harnesses)
+1. ❗ Opened issue [#14130](https://github.com/react-hook-form/react-hook-form/issues/14130) in [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)
+2. 🎉 Merged PR [#1](https://github.com/Puppo/santa-is-coming/pull/1) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+3. 💪 Opened PR [#1](https://github.com/Puppo/santa-is-coming/pull/1) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+4. 💪 Opened PR [#222](https://github.com/fastify/otel/pull/222) in [fastify/otel](https://github.com/fastify/otel)
+5. 💪 Opened PR [#244](https://github.com/fastify/fastify-sensible/pull/244) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

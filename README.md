@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#161](https://github.com/webmachinelearning/webmcp/issues/161#issuecomment-7692898537) in [webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp)
-2. 🎉 Merged PR [#10](https://github.com/Puppo/docker-harnesses/pull/10) in [Puppo/docker-harnesses](https://github.com/Puppo/docker-harnesses)
-3. 💪 Opened PR [#10](https://github.com/Puppo/docker-harnesses/pull/10) in [Puppo/docker-harnesses](https://github.com/Puppo/docker-harnesses)
-4. 🎉 Merged PR [#5](https://github.com/Puppo/minesweeper/pull/5) in [Puppo/minesweeper](https://github.com/Puppo/minesweeper)
-5. 💪 Opened PR [#5](https://github.com/Puppo/minesweeper/pull/5) in [Puppo/minesweeper](https://github.com/Puppo/minesweeper)
+1. 💪 Opened PR [#244](https://github.com/fastify/fastify-sensible/pull/244) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
+2. 💪 Opened PR [#243](https://github.com/fastify/fastify-sensible/pull/243) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
+3. 🗣 Commented on [#161](https://github.com/webmachinelearning/webmcp/issues/161#issuecomment-7692898537) in [webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp)
+4. 🎉 Merged PR [#10](https://github.com/Puppo/docker-harnesses/pull/10) in [Puppo/docker-harnesses](https://github.com/Puppo/docker-harnesses)
+5. 💪 Opened PR [#10](https://github.com/Puppo/docker-harnesses/pull/10) in [Puppo/docker-harnesses](https://github.com/Puppo/docker-harnesses)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

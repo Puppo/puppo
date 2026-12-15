@@ -54,11 +54,11 @@
 
 ## 📝 Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Exploring Chrome’s Decisions API with a Game of Guess Who?](https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7)
 - [Teaching an Agent to Play Minesweeper with WebMCP](https://dev.to/playfulprogramming/teaching-an-agent-to-play-minesweeper-with-webmcp-2g3f)
 - [WebMCP in Practice - Build a WebMCP Tool with a Coding-Agent Skill](https://dev.to/playfulprogramming/webmcp-in-practice-build-a-webmcp-tool-with-a-coding-agent-skill-4hnh)
 - [Building the Modern Web with AI: Modernizing Existing UI with Modern Web Guidance](https://dev.to/playfulprogramming/building-the-modern-web-with-ai-modernizing-existing-ui-with-modern-web-guidance-m89)
 - [WebMCP in Practice - Test Agent Outcomes, Not Just Tool Calls](https://dev.to/playfulprogramming/webmcp-in-practice-test-agent-outcomes-not-just-tool-calls-23h5)
-- [WebMCP in Practice — Keep Tools Honest When State Changes](https://dev.to/playfulprogramming/webmcp-in-practice-keep-tools-honest-when-state-changes-cg5)
 <!-- BLOG-POST-LIST:END -->
 
 ## ⚡ Recent Activities

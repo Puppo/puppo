@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7](https://github.com/Puppo/santa-is-coming/pull/7#issuecomment-7739077825) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
-2. 🎉 Merged PR [#3](https://github.com/Puppo/santa-is-coming/pull/3) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
-3. 🗣 Commented on [#6](https://github.com/Puppo/santa-is-coming/pull/6#issuecomment-7739096513) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
-4. 💪 Opened PR [#3](https://github.com/Puppo/santa-is-coming/pull/3) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
-5. 🎉 Merged PR [#2](https://github.com/Puppo/santa-is-coming/pull/2) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+1. 💪 Opened PR [#17312](https://github.com/dependabot/dependabot-core/pull/17312) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+2. 🗣 Commented on [#17255](https://github.com/dependabot/dependabot-core/issues/17255#issuecomment-7743901973) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+3. 🗣 Commented on [#7](https://github.com/Puppo/santa-is-coming/pull/7#issuecomment-7739077825) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+4. 🎉 Merged PR [#3](https://github.com/Puppo/santa-is-coming/pull/3) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+5. 🗣 Commented on [#6](https://github.com/Puppo/santa-is-coming/pull/6#issuecomment-7739096513) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#243](https://github.com/fastify/fastify-sensible/pull/243) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
-2. 💪 Opened PR [#17312](https://github.com/dependabot/dependabot-core/pull/17312) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-3. 🗣 Commented on [#17255](https://github.com/dependabot/dependabot-core/issues/17255#issuecomment-7743901973) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-4. 🗣 Commented on [#7](https://github.com/Puppo/santa-is-coming/pull/7#issuecomment-7739077825) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
-5. 🎉 Merged PR [#3](https://github.com/Puppo/santa-is-coming/pull/3) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+1. 🗣 Commented on [#3](https://github.com/tstyche/tstyche-skills/pull/3#issuecomment-7845087245) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
+2. 🎉 Merged PR [#243](https://github.com/fastify/fastify-sensible/pull/243) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
+3. 💪 Opened PR [#17312](https://github.com/dependabot/dependabot-core/pull/17312) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+4. 🗣 Commented on [#17255](https://github.com/dependabot/dependabot-core/issues/17255#issuecomment-7743901973) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
+5. 🗣 Commented on [#7](https://github.com/Puppo/santa-is-coming/pull/7#issuecomment-7739077825) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

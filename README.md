@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3](https://github.com/tstyche/tstyche-skills/pull/3#issuecomment-7845087245) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
-2. 🎉 Merged PR [#243](https://github.com/fastify/fastify-sensible/pull/243) in [fastify/fastify-sensible](https://github.com/fastify/fastify-sensible)
-3. 💪 Opened PR [#17312](https://github.com/dependabot/dependabot-core/pull/17312) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-4. 🗣 Commented on [#17255](https://github.com/dependabot/dependabot-core/issues/17255#issuecomment-7743901973) in [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core)
-5. 🗣 Commented on [#7](https://github.com/Puppo/santa-is-coming/pull/7#issuecomment-7739077825) in [Puppo/santa-is-coming](https://github.com/Puppo/santa-is-coming)
+1. 🗣 Commented on [#6834](https://github.com/fastify/fastify/issues/6834#issuecomment-7990354165) in [fastify/fastify](https://github.com/fastify/fastify)
+2. 💪 Opened PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
+3. 💪 Opened PR [#28](https://github.com/fastify/fastify-fetch/pull/28) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
+4. 💪 Opened PR [#188](https://github.com/fastify/fastify-circuit-breaker/pull/188) in [fastify/fastify-circuit-breaker](https://github.com/fastify/fastify-circuit-breaker)
+5. 🗣 Commented on [#3](https://github.com/tstyche/tstyche-skills/pull/3#issuecomment-7845087245) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

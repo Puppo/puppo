@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
-2. 💪 Opened PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
-3. ❗ Opened issue [#5](https://github.com/Puppo/fastify-contribute-skills/issues/5) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
-4. ❗ Opened issue [#4](https://github.com/Puppo/fastify-contribute-skills/issues/4) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
-5. 🗣 Commented on [#6834](https://github.com/fastify/fastify/issues/6834#issuecomment-7990354165) in [fastify/fastify](https://github.com/fastify/fastify)
+1. 🎉 Merged PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
+2. 🎉 Merged PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
+3. 💪 Opened PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
+4. ❗ Opened issue [#5](https://github.com/Puppo/fastify-contribute-skills/issues/5) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
+5. ❗ Opened issue [#4](https://github.com/Puppo/fastify-contribute-skills/issues/4) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

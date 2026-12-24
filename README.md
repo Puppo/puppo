@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6834](https://github.com/fastify/fastify/issues/6834#issuecomment-7990354165) in [fastify/fastify](https://github.com/fastify/fastify)
-2. 💪 Opened PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
-3. 💪 Opened PR [#28](https://github.com/fastify/fastify-fetch/pull/28) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
-4. 💪 Opened PR [#188](https://github.com/fastify/fastify-circuit-breaker/pull/188) in [fastify/fastify-circuit-breaker](https://github.com/fastify/fastify-circuit-breaker)
-5. 🗣 Commented on [#3](https://github.com/tstyche/tstyche-skills/pull/3#issuecomment-7845087245) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
+1. ❗ Opened issue [#5](https://github.com/Puppo/fastify-contribute-skills/issues/5) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
+2. ❗ Opened issue [#4](https://github.com/Puppo/fastify-contribute-skills/issues/4) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
+3. 🗣 Commented on [#6834](https://github.com/fastify/fastify/issues/6834#issuecomment-7990354165) in [fastify/fastify](https://github.com/fastify/fastify)
+4. 💪 Opened PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
+5. 💪 Opened PR [#28](https://github.com/fastify/fastify-fetch/pull/28) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

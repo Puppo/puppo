@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/tstyche/tstyche-skills/pull/3) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
-2. 🎉 Merged PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
-3. 🎉 Merged PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
-4. 💪 Opened PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
-5. ❗ Opened issue [#5](https://github.com/Puppo/fastify-contribute-skills/issues/5) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
+1. 💪 Opened PR [#305](https://github.com/fastify/fastify-type-provider-typebox/pull/305) in [fastify/fastify-type-provider-typebox](https://github.com/fastify/fastify-type-provider-typebox)
+2. 💪 Opened PR [#155](https://github.com/fastify/fastify-routes/pull/155) in [fastify/fastify-routes](https://github.com/fastify/fastify-routes)
+3. 🎉 Merged PR [#3](https://github.com/tstyche/tstyche-skills/pull/3) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
+4. 🎉 Merged PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
+5. 🎉 Merged PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

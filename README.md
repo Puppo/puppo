@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#439](https://github.com/fastify/fastify-cors/pull/439) in [fastify/fastify-cors](https://github.com/fastify/fastify-cors)
-2. 💪 Opened PR [#395](https://github.com/fastify/fastify-cookie/pull/395) in [fastify/fastify-cookie](https://github.com/fastify/fastify-cookie)
-3. 💪 Opened PR [#462](https://github.com/fastify/fastify-compress/pull/462) in [fastify/fastify-compress](https://github.com/fastify/fastify-compress)
-4. 💪 Opened PR [#212](https://github.com/fastify/fastify-caching/pull/212) in [fastify/fastify-caching](https://github.com/fastify/fastify-caching)
-5. 💪 Opened PR [#222](https://github.com/fastify/fastify-awilix/pull/222) in [fastify/fastify-awilix](https://github.com/fastify/fastify-awilix)
+1. 💪 Opened PR [#310](https://github.com/fastify/under-pressure/pull/310) in [fastify/under-pressure](https://github.com/fastify/under-pressure)
+2. 💪 Opened PR [#77](https://github.com/fastify/sse/pull/77) in [fastify/sse](https://github.com/fastify/sse)
+3. 💪 Opened PR [#542](https://github.com/fastify/point-of-view/pull/542) in [fastify/point-of-view](https://github.com/fastify/point-of-view)
+4. 💪 Opened PR [#289](https://github.com/fastify/middie/pull/289) in [fastify/middie](https://github.com/fastify/middie)
+5. 💪 Opened PR [#165](https://github.com/fastify/fastify-zipkin/pull/165) in [fastify/fastify-zipkin](https://github.com/fastify/fastify-zipkin)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

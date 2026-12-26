@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#305](https://github.com/fastify/fastify-type-provider-typebox/pull/305) in [fastify/fastify-type-provider-typebox](https://github.com/fastify/fastify-type-provider-typebox)
-2. 💪 Opened PR [#155](https://github.com/fastify/fastify-routes/pull/155) in [fastify/fastify-routes](https://github.com/fastify/fastify-routes)
-3. 🎉 Merged PR [#3](https://github.com/tstyche/tstyche-skills/pull/3) in [tstyche/tstyche-skills](https://github.com/tstyche/tstyche-skills)
-4. 🎉 Merged PR [#100](https://github.com/fastify/one-line-logger/pull/100) in [fastify/one-line-logger](https://github.com/fastify/one-line-logger)
-5. 🎉 Merged PR [#29](https://github.com/fastify/fastify-fetch/pull/29) in [fastify/fastify-fetch](https://github.com/fastify/fastify-fetch)
+1. 💪 Opened PR [#439](https://github.com/fastify/fastify-cors/pull/439) in [fastify/fastify-cors](https://github.com/fastify/fastify-cors)
+2. 💪 Opened PR [#395](https://github.com/fastify/fastify-cookie/pull/395) in [fastify/fastify-cookie](https://github.com/fastify/fastify-cookie)
+3. 💪 Opened PR [#462](https://github.com/fastify/fastify-compress/pull/462) in [fastify/fastify-compress](https://github.com/fastify/fastify-compress)
+4. 💪 Opened PR [#212](https://github.com/fastify/fastify-caching/pull/212) in [fastify/fastify-caching](https://github.com/fastify/fastify-caching)
+5. 💪 Opened PR [#222](https://github.com/fastify/fastify-awilix/pull/222) in [fastify/fastify-awilix](https://github.com/fastify/fastify-awilix)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

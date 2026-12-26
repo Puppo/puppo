@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#310](https://github.com/fastify/under-pressure/pull/310) in [fastify/under-pressure](https://github.com/fastify/under-pressure)
-2. 💪 Opened PR [#77](https://github.com/fastify/sse/pull/77) in [fastify/sse](https://github.com/fastify/sse)
-3. 💪 Opened PR [#542](https://github.com/fastify/point-of-view/pull/542) in [fastify/point-of-view](https://github.com/fastify/point-of-view)
-4. 💪 Opened PR [#289](https://github.com/fastify/middie/pull/289) in [fastify/middie](https://github.com/fastify/middie)
-5. 💪 Opened PR [#165](https://github.com/fastify/fastify-zipkin/pull/165) in [fastify/fastify-zipkin](https://github.com/fastify/fastify-zipkin)
+1. 💪 Opened PR [#65](https://github.com/fastify/fastify-valkey-glide/pull/65) in [fastify/fastify-valkey-glide](https://github.com/fastify/fastify-valkey-glide)
+2. 💪 Opened PR [#271](https://github.com/fastify/fastify-redis/pull/271) in [fastify/fastify-redis](https://github.com/fastify/fastify-redis)
+3. 💪 Opened PR [#489](https://github.com/fastify/fastify-rate-limit/pull/489) in [fastify/fastify-rate-limit](https://github.com/fastify/fastify-rate-limit)
+4. 💪 Opened PR [#243](https://github.com/fastify/fastify-postgres/pull/243) in [fastify/fastify-postgres](https://github.com/fastify/fastify-postgres)
+5. 💪 Opened PR [#87](https://github.com/fastify/fastify-opensearch/pull/87) in [fastify/fastify-opensearch](https://github.com/fastify/fastify-opensearch)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

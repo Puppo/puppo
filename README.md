@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1753](https://github.com/middyjs/middy/pull/1753) in [middyjs/middy](https://github.com/middyjs/middy)
-2. 🎉 Merged PR [#542](https://github.com/fastify/point-of-view/pull/542) in [fastify/point-of-view](https://github.com/fastify/point-of-view)
-3. 💪 Opened PR [#272](https://github.com/fastify/fastify-redis/pull/272) in [fastify/fastify-redis](https://github.com/fastify/fastify-redis)
-4. 💪 Opened PR [#202](https://github.com/fastify/ajv-compiler/pull/202) in [fastify/ajv-compiler](https://github.com/fastify/ajv-compiler)
-5. 💪 Opened PR [#7495](https://github.com/fastify/fastify/pull/7495) in [fastify/fastify](https://github.com/fastify/fastify)
+1. 💪 Opened PR [#521](https://github.com/fastify/fastify-vite/pull/521) in [fastify/fastify-vite](https://github.com/fastify/fastify-vite)
+2. 💪 Opened PR [#162](https://github.com/fastify/fastify-accepts-serializer/pull/162) in [fastify/fastify-accepts-serializer](https://github.com/fastify/fastify-accepts-serializer)
+3. 💪 Opened PR [#44](https://github.com/fastify/openapi-schema-diff/pull/44) in [fastify/openapi-schema-diff](https://github.com/fastify/openapi-schema-diff)
+4. 💪 Opened PR [#1753](https://github.com/middyjs/middy/pull/1753) in [middyjs/middy](https://github.com/middyjs/middy)
+5. 🎉 Merged PR [#542](https://github.com/fastify/point-of-view/pull/542) in [fastify/point-of-view](https://github.com/fastify/point-of-view)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

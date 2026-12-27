@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#201](https://github.com/fastify/ajv-compiler/pull/201) in [fastify/ajv-compiler](https://github.com/fastify/ajv-compiler)
-2. 🎉 Merged PR [#992](https://github.com/fastify/fast-json-stringify/pull/992) in [fastify/fast-json-stringify](https://github.com/fastify/fast-json-stringify)
-3. 🎉 Merged PR [#202](https://github.com/fastify/ajv-compiler/pull/202) in [fastify/ajv-compiler](https://github.com/fastify/ajv-compiler)
-4. 🎉 Merged PR [#162](https://github.com/fastify/fastify-accepts-serializer/pull/162) in [fastify/fastify-accepts-serializer](https://github.com/fastify/fastify-accepts-serializer)
-5. 🎉 Merged PR [#271](https://github.com/fastify/fastify-redis/pull/271) in [fastify/fastify-redis](https://github.com/fastify/fastify-redis)
+1. 🗣 Commented on [#506](https://github.com/fastify/website/pull/506#issuecomment-8128769473) in [fastify/website](https://github.com/fastify/website)
+2. 🎉 Merged PR [#543](https://github.com/fastify/website/pull/543) in [fastify/website](https://github.com/fastify/website)
+3. 💪 Opened PR [#543](https://github.com/fastify/website/pull/543) in [fastify/website](https://github.com/fastify/website)
+4. 💪 Opened PR [#164](https://github.com/fastify/fastify-accepts-serializer/pull/164) in [fastify/fastify-accepts-serializer](https://github.com/fastify/fastify-accepts-serializer)
+5. 🎉 Merged PR [#201](https://github.com/fastify/ajv-compiler/pull/201) in [fastify/ajv-compiler](https://github.com/fastify/ajv-compiler)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

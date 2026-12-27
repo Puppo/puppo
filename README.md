@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#65](https://github.com/fastify/fastify-valkey-glide/pull/65) in [fastify/fastify-valkey-glide](https://github.com/fastify/fastify-valkey-glide)
-2. 💪 Opened PR [#271](https://github.com/fastify/fastify-redis/pull/271) in [fastify/fastify-redis](https://github.com/fastify/fastify-redis)
-3. 💪 Opened PR [#489](https://github.com/fastify/fastify-rate-limit/pull/489) in [fastify/fastify-rate-limit](https://github.com/fastify/fastify-rate-limit)
-4. 💪 Opened PR [#243](https://github.com/fastify/fastify-postgres/pull/243) in [fastify/fastify-postgres](https://github.com/fastify/fastify-postgres)
-5. 💪 Opened PR [#87](https://github.com/fastify/fastify-opensearch/pull/87) in [fastify/fastify-opensearch](https://github.com/fastify/fastify-opensearch)
+1. 💪 Opened PR [#1753](https://github.com/middyjs/middy/pull/1753) in [middyjs/middy](https://github.com/middyjs/middy)
+2. 🎉 Merged PR [#542](https://github.com/fastify/point-of-view/pull/542) in [fastify/point-of-view](https://github.com/fastify/point-of-view)
+3. 💪 Opened PR [#272](https://github.com/fastify/fastify-redis/pull/272) in [fastify/fastify-redis](https://github.com/fastify/fastify-redis)
+4. 💪 Opened PR [#202](https://github.com/fastify/ajv-compiler/pull/202) in [fastify/ajv-compiler](https://github.com/fastify/ajv-compiler)
+5. 💪 Opened PR [#7495](https://github.com/fastify/fastify/pull/7495) in [fastify/fastify](https://github.com/fastify/fastify)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#55](https://github.com/fastify/merge-json-schemas/pull/55) in [fastify/merge-json-schemas](https://github.com/fastify/merge-json-schemas)
-2. 🎉 Merged PR [#145](https://github.com/fastify/restartable/pull/145) in [fastify/restartable](https://github.com/fastify/restartable)
-3. 🎉 Merged PR [#108](https://github.com/fastify/deepmerge/pull/108) in [fastify/deepmerge](https://github.com/fastify/deepmerge)
-4. 🎉 Merged PR [#177](https://github.com/fastify/fastify-response-validation/pull/177) in [fastify/fastify-response-validation](https://github.com/fastify/fastify-response-validation)
-5. 💪 Opened PR [#243](https://github.com/nearform/sql/pull/243) in [nearform/sql](https://github.com/nearform/sql)
+1. 💪 Opened PR [#68658](https://github.com/nodejs/node/pull/68658) in [nodejs/node](https://github.com/nodejs/node)
+2. 🗣 Commented on [#68120](https://github.com/nodejs/node/issues/68120#issuecomment-8155201179) in [nodejs/node](https://github.com/nodejs/node)
+3. 🎉 Merged PR [#55](https://github.com/fastify/merge-json-schemas/pull/55) in [fastify/merge-json-schemas](https://github.com/fastify/merge-json-schemas)
+4. 🎉 Merged PR [#145](https://github.com/fastify/restartable/pull/145) in [fastify/restartable](https://github.com/fastify/restartable)
+5. 🎉 Merged PR [#108](https://github.com/fastify/deepmerge/pull/108) in [fastify/deepmerge](https://github.com/fastify/deepmerge)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7495](https://github.com/fastify/fastify/pull/7495) in [fastify/fastify](https://github.com/fastify/fastify)
-2. 🎉 Merged PR [#545](https://github.com/fastify/website/pull/545) in [fastify/website](https://github.com/fastify/website)
-3. 🗣 Commented on [#2357](https://github.com/svg/svgo/pull/2357#issuecomment-8140137776) in [svg/svgo](https://github.com/svg/svgo)
-4. 💪 Opened PR [#545](https://github.com/fastify/website/pull/545) in [fastify/website](https://github.com/fastify/website)
-5. 🎉 Merged PR [#164](https://github.com/fastify/fastify-accepts-serializer/pull/164) in [fastify/fastify-accepts-serializer](https://github.com/fastify/fastify-accepts-serializer)
+1. 🎉 Merged PR [#55](https://github.com/fastify/merge-json-schemas/pull/55) in [fastify/merge-json-schemas](https://github.com/fastify/merge-json-schemas)
+2. 🎉 Merged PR [#145](https://github.com/fastify/restartable/pull/145) in [fastify/restartable](https://github.com/fastify/restartable)
+3. 🎉 Merged PR [#108](https://github.com/fastify/deepmerge/pull/108) in [fastify/deepmerge](https://github.com/fastify/deepmerge)
+4. 🎉 Merged PR [#177](https://github.com/fastify/fastify-response-validation/pull/177) in [fastify/fastify-response-validation](https://github.com/fastify/fastify-response-validation)
+5. 💪 Opened PR [#243](https://github.com/nearform/sql/pull/243) in [nearform/sql](https://github.com/nearform/sql)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

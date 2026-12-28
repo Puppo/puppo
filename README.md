@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#164](https://github.com/fastify/fastify-accepts-serializer/pull/164) in [fastify/fastify-accepts-serializer](https://github.com/fastify/fastify-accepts-serializer)
-2. 💪 Opened PR [#38](https://github.com/tscircuit/format-si-unit/pull/38) in [tscircuit/format-si-unit](https://github.com/tscircuit/format-si-unit)
-3. 🗣 Commented on [#506](https://github.com/fastify/website/pull/506#issuecomment-8128769473) in [fastify/website](https://github.com/fastify/website)
-4. 🎉 Merged PR [#543](https://github.com/fastify/website/pull/543) in [fastify/website](https://github.com/fastify/website)
-5. 💪 Opened PR [#543](https://github.com/fastify/website/pull/543) in [fastify/website](https://github.com/fastify/website)
+1. 🎉 Merged PR [#7495](https://github.com/fastify/fastify/pull/7495) in [fastify/fastify](https://github.com/fastify/fastify)
+2. 🎉 Merged PR [#545](https://github.com/fastify/website/pull/545) in [fastify/website](https://github.com/fastify/website)
+3. 🗣 Commented on [#2357](https://github.com/svg/svgo/pull/2357#issuecomment-8140137776) in [svg/svgo](https://github.com/svg/svgo)
+4. 💪 Opened PR [#545](https://github.com/fastify/website/pull/545) in [fastify/website](https://github.com/fastify/website)
+5. 🎉 Merged PR [#164](https://github.com/fastify/fastify-accepts-serializer/pull/164) in [fastify/fastify-accepts-serializer](https://github.com/fastify/fastify-accepts-serializer)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

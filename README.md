@@ -54,11 +54,11 @@
 
 ## 📝 Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l)
 - [Can an AI Agent Beat You at a Semantic Word Game?](https://dev.to/playfulprogramming/can-an-ai-agent-beat-you-at-a-semantic-word-game-2mee)
 - [Hot or Cold? Exploring Semantic Similarity with Chrome’s Built-in AI](https://dev.to/playfulprogramming/hot-or-cold-exploring-semantic-similarity-with-chromes-built-in-ai-5g1j)
 - [Exploring Chrome’s Decisions API with a Game of Guess Who?](https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7)
 - [Teaching an Agent to Play Minesweeper with WebMCP](https://dev.to/playfulprogramming/teaching-an-agent-to-play-minesweeper-with-webmcp-2g3f)
-- [WebMCP in Practice - Build a WebMCP Tool with a Coding-Agent Skill](https://dev.to/playfulprogramming/webmcp-in-practice-build-a-webmcp-tool-with-a-coding-agent-skill-4hnh)
 <!-- BLOG-POST-LIST:END -->
 
 ## ⚡ Recent Activities

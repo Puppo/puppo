@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#77](https://github.com/fastify/sse/pull/77) in [fastify/sse](https://github.com/fastify/sse)
-2. 💪 Opened PR [#68658](https://github.com/nodejs/node/pull/68658) in [nodejs/node](https://github.com/nodejs/node)
-3. 🗣 Commented on [#68120](https://github.com/nodejs/node/issues/68120#issuecomment-8155201179) in [nodejs/node](https://github.com/nodejs/node)
-4. 🎉 Merged PR [#55](https://github.com/fastify/merge-json-schemas/pull/55) in [fastify/merge-json-schemas](https://github.com/fastify/merge-json-schemas)
-5. 🎉 Merged PR [#145](https://github.com/fastify/restartable/pull/145) in [fastify/restartable](https://github.com/fastify/restartable)
+1. 🎉 Merged PR [#181](https://github.com/fastify/fastify-error/pull/181) in [fastify/fastify-error](https://github.com/fastify/fastify-error)
+2. 🎉 Merged PR [#77](https://github.com/fastify/sse/pull/77) in [fastify/sse](https://github.com/fastify/sse)
+3. 💪 Opened PR [#68658](https://github.com/nodejs/node/pull/68658) in [nodejs/node](https://github.com/nodejs/node)
+4. 🗣 Commented on [#68120](https://github.com/nodejs/node/issues/68120#issuecomment-8155201179) in [nodejs/node](https://github.com/nodejs/node)
+5. 🎉 Merged PR [#55](https://github.com/fastify/merge-json-schemas/pull/55) in [fastify/merge-json-schemas](https://github.com/fastify/merge-json-schemas)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

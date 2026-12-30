@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#181](https://github.com/fastify/fastify-error/pull/181) in [fastify/fastify-error](https://github.com/fastify/fastify-error)
-2. 🎉 Merged PR [#77](https://github.com/fastify/sse/pull/77) in [fastify/sse](https://github.com/fastify/sse)
-3. 💪 Opened PR [#68658](https://github.com/nodejs/node/pull/68658) in [nodejs/node](https://github.com/nodejs/node)
-4. 🗣 Commented on [#68120](https://github.com/nodejs/node/issues/68120#issuecomment-8155201179) in [nodejs/node](https://github.com/nodejs/node)
-5. 🎉 Merged PR [#55](https://github.com/fastify/merge-json-schemas/pull/55) in [fastify/merge-json-schemas](https://github.com/fastify/merge-json-schemas)
+1. 🎉 Merged PR [#521](https://github.com/fastify/fastify-vite/pull/521) in [fastify/fastify-vite](https://github.com/fastify/fastify-vite)
+2. 💪 Opened PR [#187](https://github.com/xedotnet/website/pull/187) in [xedotnet/website](https://github.com/xedotnet/website)
+3. 🎉 Merged PR [#6](https://github.com/Puppo/fastify-contribute-skills/pull/6) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
+4. 💪 Opened PR [#6](https://github.com/Puppo/fastify-contribute-skills/pull/6) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
+5. 🗣 Commented on [#521](https://github.com/fastify/fastify-vite/pull/521#issuecomment-8224007421) in [fastify/fastify-vite](https://github.com/fastify/fastify-vite)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

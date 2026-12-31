@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#521](https://github.com/fastify/fastify-vite/pull/521) in [fastify/fastify-vite](https://github.com/fastify/fastify-vite)
-2. 💪 Opened PR [#187](https://github.com/xedotnet/website/pull/187) in [xedotnet/website](https://github.com/xedotnet/website)
-3. 🎉 Merged PR [#6](https://github.com/Puppo/fastify-contribute-skills/pull/6) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
-4. 💪 Opened PR [#6](https://github.com/Puppo/fastify-contribute-skills/pull/6) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
-5. 🗣 Commented on [#521](https://github.com/fastify/fastify-vite/pull/521#issuecomment-8224007421) in [fastify/fastify-vite](https://github.com/fastify/fastify-vite)
+1. 🎉 Merged PR [#156](https://github.com/xedotnet/website/pull/156) in [xedotnet/website](https://github.com/xedotnet/website)
+2. 🎉 Merged PR [#187](https://github.com/xedotnet/website/pull/187) in [xedotnet/website](https://github.com/xedotnet/website)
+3. 🎉 Merged PR [#521](https://github.com/fastify/fastify-vite/pull/521) in [fastify/fastify-vite](https://github.com/fastify/fastify-vite)
+4. 💪 Opened PR [#187](https://github.com/xedotnet/website/pull/187) in [xedotnet/website](https://github.com/xedotnet/website)
+5. 🎉 Merged PR [#6](https://github.com/Puppo/fastify-contribute-skills/pull/6) in [Puppo/fastify-contribute-skills](https://github.com/Puppo/fastify-contribute-skills)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#68812](https://github.com/nodejs/node/issues/68812#issuecomment-8299508124) in [nodejs/node](https://github.com/nodejs/node)
-2. ❌ Closed PR [#252](https://github.com/fastify/fast-uri/pull/252) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
-3. 🗣 Commented on [#252](https://github.com/fastify/fast-uri/pull/252#issuecomment-8291656033) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
-4. 💪 Opened PR [#68791](https://github.com/nodejs/node/pull/68791) in [nodejs/node](https://github.com/nodejs/node)
-5. 💪 Opened PR [#68775](https://github.com/nodejs/node/pull/68775) in [nodejs/node](https://github.com/nodejs/node)
+1. 🎉 Merged PR [#1753](https://github.com/middyjs/middy/pull/1753) in [middyjs/middy](https://github.com/middyjs/middy)
+2. 💪 Opened PR [#68846](https://github.com/nodejs/node/pull/68846) in [nodejs/node](https://github.com/nodejs/node)
+3. 🗣 Commented on [#68812](https://github.com/nodejs/node/issues/68812#issuecomment-8299508124) in [nodejs/node](https://github.com/nodejs/node)
+4. ❌ Closed PR [#252](https://github.com/fastify/fast-uri/pull/252) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
+5. 🗣 Commented on [#252](https://github.com/fastify/fast-uri/pull/252#issuecomment-8291656033) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating

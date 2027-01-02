@@ -64,11 +64,11 @@
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#68791](https://github.com/nodejs/node/pull/68791) in [nodejs/node](https://github.com/nodejs/node)
-2. 💪 Opened PR [#68775](https://github.com/nodejs/node/pull/68775) in [nodejs/node](https://github.com/nodejs/node)
-3. 🗣 Commented on [#68767](https://github.com/nodejs/node/issues/68767#issuecomment-8287767392) in [nodejs/node](https://github.com/nodejs/node)
-4. 💪 Opened PR [#68774](https://github.com/nodejs/node/pull/68774) in [nodejs/node](https://github.com/nodejs/node)
-5. 💪 Opened PR [#252](https://github.com/fastify/fast-uri/pull/252) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
+1. ❌ Closed PR [#252](https://github.com/fastify/fast-uri/pull/252) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
+2. 🗣 Commented on [#252](https://github.com/fastify/fast-uri/pull/252#issuecomment-8291656033) in [fastify/fast-uri](https://github.com/fastify/fast-uri)
+3. 💪 Opened PR [#68791](https://github.com/nodejs/node/pull/68791) in [nodejs/node](https://github.com/nodejs/node)
+4. 💪 Opened PR [#68775](https://github.com/nodejs/node/pull/68775) in [nodejs/node](https://github.com/nodejs/node)
+5. 🗣 Commented on [#68767](https://github.com/nodejs/node/issues/68767#issuecomment-8287767392) in [nodejs/node](https://github.com/nodejs/node)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
